@@ -1,6 +1,6 @@
 # Project Team WaterBenders
 
-Zie de [README.md](/project/docs/README.md) in folder `docs/` voor meer informatie en instructies over het uitvoeren van het project.
+Zie de [README.md](docs/README.md) in folder `docs/` voor meer informatie en instructies over het uitvoeren van het project.
 
 ## Introductie
 
